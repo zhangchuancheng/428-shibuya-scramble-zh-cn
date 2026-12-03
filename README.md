@@ -2,7 +2,7 @@
 
 适用于 Steam Windows 英文版《428: Shibuya Scramble》。五位主角的旁白、对白和选项均已独立重译成简体中文，汉化也覆盖分支结局、配角故事、隐藏篇和游戏内词条。
 
-**[下载最新补丁](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/releases/latest)** · [反馈错字或显示问题](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/issues)
+**[下载最新补丁](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/releases/latest)** · [中文安装指南（自己安装或让 AI 代装）](docs/简体中文补丁安装指南.md) · [反馈错字或显示问题](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/issues)
 
 ## 安装
 
