@@ -1,0 +1,576 @@
+[
+    {
+        "name":  "shibuya_desktop_data_core_patch.wad",
+        "delta":  "core.delta",
+        "original":  "0F500831CA8B95A4BB4E1FC75F0FB5281DA5E5A780BF5665DA6D0E7BB7188953",
+        "modded":  "0EA1D9AA83D5482977C0EE4C7806DAF0FFEF69DD0DF803F70BAE1CEA40F6CAE0",
+        "deltaHash":  "584A07E9BDA7468ABCA75EE4E092DDF274C025A1BD95A92BDC731DF5E377CFA3",
+        "seedHash":  "657DF69EB47B9E35CF09658E637B0BDE4E8AF97A58D7C2B76C23477F890DBE55",
+        "previous":  [
+                         "F7F501ECEE8569AB59E223CDB06B15D2D49CE11FD59E6488849D43DBD1335AF1",
+                         "AE2F2AB6DA80ADF454F764E8B7E8EA5F17228C17DD78D0B53FDB2EB44E38E6FF"
+                     ],
+        "slices":  [
+                       {
+                           "name":  "fonts/sn4_p03.TTF",
+                           "at":  183020,
+                           "size":  2896160,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "fonts/tahoma.ttf",
+                           "at":  3079180,
+                           "size":  700180,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "fonts/FOT-SkipStd-B.otf",
+                           "at":  28473992,
+                           "size":  6757084,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "fonts/hgrck.ttc",
+                           "at":  35231076,
+                           "size":  5004324,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "fonts/hgrpre.ttc",
+                           "at":  40235400,
+                           "size":  2717720,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/bonus_mat.dds",
+                           "at":  474389413,
+                           "size":  62872,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/menu_mat02.dds",
+                           "at":  480044845,
+                           "size":  262272,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/siori02_mat.dds",
+                           "at":  480656829,
+                           "size":  62592,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_01.dds",
+                           "at":  480719421,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_02.dds",
+                           "at":  481756349,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_03.dds",
+                           "at":  482793277,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_04.dds",
+                           "at":  483830205,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_canaan_01.dds",
+                           "at":  484867133,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_canaan_02.dds",
+                           "at":  485904061,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_canaan_03.dds",
+                           "at":  486940989,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_canaan_04.dds",
+                           "at":  487977917,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_tc01.dds",
+                           "at":  489014845,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_tc02.dds",
+                           "at":  490051773,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_tc03.dds",
+                           "at":  491088701,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_yomi01.dds",
+                           "at":  492125629,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/sousa_yomi03.dds",
+                           "at":  494199485,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/tc_428_mat.dds",
+                           "at":  495236413,
+                           "size":  87568,
+                           "archive":  "shibuya_desktop_data_core.wad"
+                       }
+                   ]
+    },
+    {
+        "name":  "shibuya_desktop_data_main_patch.wad",
+        "delta":  "main.delta",
+        "original":  "8D531C34ABB79628B5340867441B24144180FDBE52A2DED2B5803E5B9848732E",
+        "modded":  "84A9F46D5F86AE2F20EDA9FDACF5F455D09A748DFE3A587DFF56698DB00EF35E",
+        "deltaHash":  "B6BDA96707A6516C749A41709CA9B1C8382502E7E82A43CB6429164A49903469",
+        "seedHash":  "E2A0A79F5F82232276594C96266C3576047584EC12A831827773CD87CA09E3EE",
+        "previous":  [
+                         "230C8D6A2CA4903B39EF4890E5DF2762C9FB65CB56E9F914A2FD71CF8C35820B",
+                         "84A9F46D5F86AE2F20EDA9FDACF5F455D09A748DFE3A587DFF56698DB00EF35E"
+                     ],
+        "slices":  [
+                       {
+                           "name":  "graphic/scene/C01A/en/ex08a.dds",
+                           "at":  1546412723,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/ex08b.dds",
+                           "at":  1546873651,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx001.dds",
+                           "at":  1547334579,
+                           "size":  8912,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx002.dds",
+                           "at":  1547343491,
+                           "size":  11216,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx003.dds",
+                           "at":  1547354707,
+                           "size":  23024,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx004.dds",
+                           "at":  1547377731,
+                           "size":  28352,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx005.dds",
+                           "at":  1547406083,
+                           "size":  55136,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx006.dds",
+                           "at":  1547461219,
+                           "size":  10640,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx007.dds",
+                           "at":  1547471859,
+                           "size":  13952,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx008.dds",
+                           "at":  1547485811,
+                           "size":  10496,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/C01A/en/tx009-020.dds",
+                           "at":  1547496307,
+                           "size":  11216,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F05A/en/f05a_0010_c21.dds",
+                           "at":  2077373051,
+                           "size":  1392768,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0020_c01.dds",
+                           "at":  2586537211,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0030_c01.dds",
+                           "at":  2586998139,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0040_c01.dds",
+                           "at":  2587459067,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0050_c01.dds",
+                           "at":  2587919995,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0060_c01.dds",
+                           "at":  2588380923,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0070_c01.dds",
+                           "at":  2588841851,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0080_c02.dds",
+                           "at":  2589302779,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0110_c01.dds",
+                           "at":  2589763707,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0120_c01.dds",
+                           "at":  2590224635,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0130_c03.dds",
+                           "at":  2590685563,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0230_c01.dds",
+                           "at":  2591146491,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/F09C/en/f09c_0230_c01a.dds",
+                           "at":  2591607419,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/K03B/en/k03b_0020_c05.dds",
+                           "at":  2901946035,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/K05A/en/k05a_0080_c02.dds",
+                           "at":  2996302515,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/M05A/en/m05a_0030_c17a.dds",
+                           "at":  3748484899,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/M05A/en/m05a_0030_c17b.dds",
+                           "at":  3748945827,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/M05A/en/m05a_0030_c17c.dds",
+                           "at":  3749406755,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_01.dds",
+                           "at":  4452813843,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_02.dds",
+                           "at":  4453274771,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_03.dds",
+                           "at":  4453735699,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_04.dds",
+                           "at":  4454196627,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_05.dds",
+                           "at":  4454657555,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_06.dds",
+                           "at":  4455118483,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_07.dds",
+                           "at":  4455579411,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_08.dds",
+                           "at":  4456040339,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_09.dds",
+                           "at":  4456501267,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_10.dds",
+                           "at":  4456962195,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_11.dds",
+                           "at":  4457423123,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_12.dds",
+                           "at":  4457884051,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_13.dds",
+                           "at":  4458344979,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_14.dds",
+                           "at":  4458805907,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_15.dds",
+                           "at":  4459266835,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_16.dds",
+                           "at":  4459727763,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_17.dds",
+                           "at":  4460188691,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_18.dds",
+                           "at":  4460649619,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_19.dds",
+                           "at":  4461110547,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_20.dds",
+                           "at":  4461571475,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/sub/en/sub_21.dds",
+                           "at":  4462032403,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/T09B/en/t09b_0030_c04.dds",
+                           "at":  4573153683,
+                           "size":  460928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/TIP/en/tip_c0003.dds",
+                           "at":  4576065075,
+                           "size":  51328,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/TIP/en/tip_k1005.dds",
+                           "at":  4576116403,
+                           "size":  101504,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/TIP/en/tip_k1245.dds",
+                           "at":  4576217907,
+                           "size":  82048,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/scene/TIP/en/tip_o1135.dds",
+                           "at":  4576329459,
+                           "size":  107776,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/bc_th_quiz.dds",
+                           "at":  4658798251,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_01.dds",
+                           "at":  4660359595,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_01c.dds",
+                           "at":  4662433323,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_01w.dds",
+                           "at":  4664507051,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_02.dds",
+                           "at":  4666580779,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_02c.dds",
+                           "at":  4668654507,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_02w.dds",
+                           "at":  4670728235,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_03.dds",
+                           "at":  4672801963,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_03c.dds",
+                           "at":  4674875691,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_03w.dds",
+                           "at":  4676949419,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_04.dds",
+                           "at":  4679023147,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_04c.dds",
+                           "at":  4681096875,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_sousa_04w.dds",
+                           "at":  4683170603,
+                           "size":  2073728,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       },
+                       {
+                           "name":  "graphic/system/picture/en/ecodoa_title.dds",
+                           "at":  4685244331,
+                           "size":  1036928,
+                           "archive":  "shibuya_desktop_data_main.wad"
+                       }
+                   ]
+    }
+]
