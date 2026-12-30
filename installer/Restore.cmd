@@ -1,9 +1,12 @@
 @echo off
-setlocal
+setlocal DisableDelayedExpansion
+set "PSModulePath=%SystemRoot%\System32\WindowsPowerShell\v1.0\Modules"
+set "PS=%SystemRoot%\System32\WindowsPowerShell\v1.0\powershell.exe"
 if "%~1"=="" (
-  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Patch.ps1" -Mode Restore
+  "%PS%" -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0Patch.ps1" -Mode Restore
 ) else (
-  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "%~dp0Patch.ps1" -Mode Restore -GamePath "%~1"
+  "%PS%" -NoLogo -NoProfile -ExecutionPolicy Bypass -File "%~dp0Patch.ps1" -Mode Restore -GamePath "%~1"
 )
-if errorlevel 1 (pause & exit /b 1)
+set "rc=%errorlevel%"
 pause
+exit /b %rc%

@@ -1,49 +1,65 @@
-# 《428：被封锁的涩谷》全剧情简体中文补丁
+# 《428：被封锁的涩谷》简体中文补丁
 
-适用于 Steam Windows 英文版《428: Shibuya Scramble》。五位主角的旁白、对白和选项均已独立重译成简体中文，汉化也覆盖分支结局、配角故事、隐藏篇和游戏内词条。
+**[下载 v1.0.1 中文补丁 ZIP](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/releases/download/v1.0.1/428-shibuya-scramble-zh-cn-v1.0.1.zip)**　·　[版本记录](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/releases)　·　[校验文件](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/releases/download/v1.0.1/428-shibuya-scramble-zh-cn-v1.0.1.zip.sha256)　·　[反馈问题](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/issues/new?template=feedback.md)
 
-**[下载最新补丁](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/releases/latest)** · [中文安装指南（自己安装或让 AI 代装）](docs/简体中文补丁安装指南.md) · [反馈错字或显示问题](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/issues)
+[428: Shibuya Scramble](https://store.steampowered.com/app/648580/)　·　Steam · Windows 英文版 · Build 3172023　·　游戏所在盘建议留出 1 GB
 
-## 安装
+五位主角的剧情、选择、分支结局和隐藏篇均有中文。安装后从 Steam 照常启动，游戏语言保持 English。
 
-1. 在 Steam 安装游戏，在游戏属性中将语言设为 **English**，然后关闭游戏。
-2. 在发布页的 **Assets** 中下载文件名以 `428-shibuya-scramble-zh-cn-v` 开头的 ZIP，把里面的文件全部解压到同一个文件夹。
-3. 从 Steam 游戏库打开《428》的本地文件。回到上一级，将整个 `428_shibuya_scramble_en` 文件夹拖到解压出来的 **`Install.cmd`** 上。成功时窗口会显示 `Install verified.`。已经安装过本项目开场版的玩家也可用这一步升级。
-4. 从 Steam 照常启动。看到标题菜单出现“开始新游戏”和“读取存档”，就说明游戏已读到中文资源。
+![中文标题菜单](screenshots/title.png)
 
-如果游戏正好安装在 `E:\SteamLibrary\steamapps\common\428_shibuya_scramble_en`，第三步也可以直接双击 `Install.cmd`。发布页里由 GitHub 自动生成的 **Source code** 压缩包只包含本仓库的文件，安装用的两个差分文件在上面的补丁 ZIP 里。
+## 安装与启动
 
-![游戏内的中文书签界面和玩法指南提示](docs/game-guide-zh-cn.png)
+需要本机已安装的英文版游戏。请选择上方补丁 ZIP，Source code 缺少差分文件。
+
+1. 在 Steam 游戏属性中把语言设为 **English**，等语言文件下载完成，退出游戏。
+2. 完整解压补丁，双击 **Install.cmd**。找不到游戏时，粘贴 Steam「管理 → 浏览本地文件」打开的目录路径。也可以直接把整个 `428_shibuya_scramble_en` 文件夹拖到脚本上。
+3. 看到 `Install verified.` 后从 Steam 启动。标题菜单出现「开始新游戏」「读取存档」即已生效。显示 `0 file(s) updated.` 表示已经是目标版本。
+
+[详细安装指南与手动安装命令](docs/简体中文补丁安装指南.md)
+
+## 本版更新
+
+**v1.0.1**　安装和还原会自动查找 Steam 游戏目录，支持手动选择。选错文件夹时会先给出中文提示，避免在无关目录写入备份。沿用 v1.0.0 的译文和差分数据。
+
+## 游戏内实测截图
+
+| 显示与控制设置 | 书签和玩法指南 |
+|:---:|:---:|
+| ![显示与控制设置](screenshots/settings.png) | ![书签和玩法指南](docs/game-guide-zh-cn.png) |
+
+| 时段预告的中文字幕 | 预告对白与原画英文 |
+|:---:|:---:|
+| ![时段预告的中文字幕](screenshots/trailer.png) | ![预告对白与原画英文](screenshots/trailer-dialogue.png) |
 
 ## 汉化范围
 
-| 内容 | 覆盖情况 |
-| --- | --- |
-| 剧情与分支 | 五位主角的各时段、选项及后续、结局与 85 个坏结局，另含配角故事和隐藏篇 |
-| 词条与界面 | 可点开的词条、时间表、书签、操作提示、答题提示及部分关键图片 |
-| 影片与声音 | 片头、时段预告和部分语音配有中文字幕。预告原先印在画面里的英文仍会显示，新增中文出现在下方 |
-| 附加问答 | 题面已汉化，答案沿用游戏的英文键盘。补丁 ZIP 内另附英文拼写表，文件名标有“含谜底” |
+五位主角的旁白、对白、选项和结局，含 85 个坏结局、配角故事、隐藏篇、词条、时间表、书签和操作提示。片头、时段预告和部分语音配有中文字幕。预告片画面内的英文、环境文字、标志和片尾人名保留原貌。附加问答使用英文键盘，包内另附标明「含谜底」的拼写表。
 
-译文以游戏原有的英文和日文文本为依据，使用 AI 辅助翻译、对照与校验。个别涉及危险操作的技术细节作了概括处理。实景照片中的环境文字、原版标志和片尾人名保留原貌。
+## 存档、更新与卸载
 
-## 兼容性与验证
+- 只替换游戏目录中的两份资源包，不改存档。请保留原件备份 `428-opening-zhCN-backup`，即使玩的是全剧情版也要保留。
+- 已装本项目开场版或 v1.0.0，可直接运行新版 `Install.cmd`。已安装 v1.0.0 的玩家无需重新安装，保留新版工具即可。
+- 恢复原版时关闭游戏，双击 `Restore.cmd` 或把同一个游戏目录拖到脚本上。看到 `Restore verified.` 后再移除解压的补丁文件夹。
 
-已核对的版本为 Steam Windows 英文版，App ID `648580`，Build ID `3172023`。安装器会检查本机原版资源的 SHA-256，再由差分文件生成两份游戏资源包。可在 [installer](installer/) 查看安装脚本和文件校验清单。
+## 常见问题
 
-- 核对了 **91 份含文字的脚本**，共 41,520 个非空文本片段，另有 26 处原版排版留白。32 位和 64 位两套脚本中的 223 个选项跳转目标均与原版一致。
-- 验证了全新安装、重复安装、从开场版升级和还原。原件备份在游戏目录下的 `428-opening-zhCN-backup`，请保留该文件夹。
-- 已在游戏内检查标题、设置、书签和玩法指南，并用游戏引擎播放了带中文字幕的预告。隔离测试环境中的原版和汉化版均在开局保存后返回标题，**完整通关及正文长句的自动换行尚未实机验证**。
+**下载后找不到差分文件？** 请下载本页的补丁 ZIP。GitHub 自动生成的 Source code 不含 `core.delta` 和 `main.delta`。
 
-## 还原与常见问题
+**装完还是英文？** 确认 Steam 游戏语言是 English，并核对安装窗口里的目录与「浏览本地文件」打开的是同一处。
 
-**想恢复英文版？** 关闭游戏，把同一个游戏目录拖到 **`Restore.cmd`** 上。看到 `Restore verified.` 即已还原。安装和还原处理的是游戏资源文件，存档不在修改范围内。
+**提示版本或备份不符？** 若曾安装其他 Mod，请用其自带工具恢复原版。若缺少备份，请先找回对应的原件，再尝试还原。
 
-**装完还是英文？** 先确认 Steam 游戏语言为 English，再确认拖入的是包含 `428 Shibuya Scramble.exe` 的文件夹。如果窗口一闪而过，可在终端运行安装脚本，查看提示。
+**如何校验下载包？** 同时下载 ZIP 和同名的 `.sha256` 文件。在下载目录打开 PowerShell，运行 `Get-FileHash -Algorithm SHA256 .\428-shibuya-scramble-zh-cn-v1.0.1.zip`，核对输出与校验文件中的 64 位值。若不一致，请重新下载。
 
-**提示版本不匹配或装有其他 Mod？** 安装器会保留现有文件。若之前装过其他资源补丁，先用那个补丁自己的还原方式恢复原版，再安装本补丁。反馈问题时，请附上报错原文和 Steam Build ID。
+## 测试与反馈
 
-欢迎通过 [Issues](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/issues) 提交错字、称呼不一致、文字截断或分支异常。写明**角色、游戏内时段、最近一次选择**，再附一句上下文或截图，会更容易定位。涉及结局时，请在标题标注剧透。
+核对 91 份脚本中的 41,520 个非空片段、26 处排版留白和 223 个选项跳转目标。使用原版资源片段验证了安装、重复安装、从开场版升级与还原。游戏内实测标题、设置、书签和预告字幕。隔离环境中原版和汉化版均在开局保存后返回标题，未实测所有路线及正文长句换行。
 
-## 关于本项目
+欢迎在 [Issues](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/issues) 提交[问题反馈](https://github.com/zhangchuancheng/428-shibuya-scramble-zh-cn/issues/new?template=feedback.md)。请附上补丁版本、游戏 Build、角色、游戏内时段、最近一次选择，有报错时请保留原文。截图请遮住个人信息，涉及剧情请在标题标记剧透。
 
-本项目是非官方玩家汉化，由 [zhangchuancheng](https://github.com/zhangchuancheng) 发布。游戏及原作素材的权利归各自权利人所有。下载包提供差分补丁与安装工具，使用时需要本机已安装对应版本的游戏。
+## 制作与授权
+
+依据英文和日文文本独立重译，使用 AI 辅助翻译、对照和校验。个别涉及危险操作的技术描述作了概括处理。安装器依据本地资源生成中文文件，脚本和校验清单见 [installer](installer/)。
+
+本项目为非官方玩家汉化，需自行拥有游戏。补丁不含游戏本体。原作及相关素材归各自权利人所有。详见[使用与授权说明](LICENSE.md)。
